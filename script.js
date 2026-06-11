@@ -2,13 +2,13 @@
   "use strict";
 
   // ------- Configuration -------
-  const SERVICE_NAME = "Korean Facial";
+  const SERVICE_NAME = "Jawline Sculpting Treatment";
   const SERVICE_DURATION_MIN = 60;
 
   // GHL credentials
   const GHL = {
     locationId: 'MuLba5LCh5hOJqGAEL19',
-    calendarId: 'A9XQfSeTMvmh7bkcbMz5',
+    calendarId: 'nBKEHPUMHmOs6dyd4lTh',
     userId:     '2tQreqXcDpaAiSBqlK7T',
     apiKey:     'pit-639678d3-a746-4469-bcea-914e1c1f5a13',
     apiBase:    'https://services.leadconnectorhq.com',
@@ -296,8 +296,8 @@
         lastName: lastName || '-',
         email,
         phone,
-        source: 'Korean Facial LP',
-        tags: ['Korean Facial'],
+        source: 'Jawline Sculpting Treatment LP',
+        tags: ['Jawline Sculpting Treatment'],
       });
       const contactId = contactRes.contact?.id || contactRes.id;
 
@@ -310,7 +310,7 @@
         assignedUserId: GHL.userId,
         startTime:      isoInTz(start, BUSINESS_TZ),
         endTime:        isoInTz(end,   BUSINESS_TZ),
-        title:          `${name} — Korean Facial`,
+        title:          `${name} — Jawline Sculpting Treatment`,
         selectedTimezone: BUSINESS_TZ,
       });
 
